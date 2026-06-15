@@ -1,7 +1,7 @@
 import { Module } from '@nestjs/common';
 import { AuthServiceController } from './auth-service.controller';
 import { AuthServiceService } from './auth-service.service';
-import { KafkaModule } from '@app/kafka';
+import { KafkaClusterModule as KafkaModule } from '@app/kafka-cluster';
 import { DatabaseModule } from '@app/database';
 import { PassportModule } from '@nestjs/passport';
 import { JwtModule } from '@nestjs/jwt';

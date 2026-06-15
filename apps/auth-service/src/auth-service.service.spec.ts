@@ -1,7 +1,7 @@
 import { Test, TestingModule } from '@nestjs/testing';
 import { AuthServiceService } from './auth-service.service';
 import { JwtService } from '@nestjs/jwt';
-import { KAFKA_SERVICE } from '@app/kafka';
+import { KAFKA_SERVICE } from '@app/kafka-cluster';
 import { DatabaseService } from '@app/database';
 import * as bcrypt from 'bcrypt';
 

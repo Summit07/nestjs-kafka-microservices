@@ -1,7 +1,7 @@
 import { NestFactory } from '@nestjs/core';
 import { NotificationsServiceModule } from './notifications-service.module';
 import { MicroserviceOptions, Transport } from '@nestjs/microservices';
-import { KAFKA_BROKER, KAFKA_CLIENT_ID } from '@app/kafka';
+import { KAFKA_BROKERS, KAFKA_CLIENT_ID } from '@app/kafka-cluster';
 import { SERVICES_PORTS } from '@app/common';
 
 async function bootstrap() {
@@ -13,7 +13,7 @@ async function bootstrap() {
     options: {
       client: {
         clientId: `${KAFKA_CLIENT_ID}-notifications`,
-        brokers: [KAFKA_BROKER],
+        brokers: KAFKA_BROKERS,
       },
       consumer: {
         groupId: `notifications-consumer-group`,

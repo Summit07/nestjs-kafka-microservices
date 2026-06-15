@@ -64,6 +64,15 @@
         "tsConfigPath": "libs/kafka/tsconfig.lib.json"
       }
     },
+    "kafka-cluster": {
+      "type": "library",
+      "root": "libs/kafka-cluster",
+      "entryFile": "index",
+      "sourceRoot": "libs/kafka-cluster/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/kafka-cluster/tsconfig.lib.json"
+      }
+    },
     "notifications-service": {
       "type": "application",
       "root": "apps/notifications-service",

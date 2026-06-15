@@ -1,6 +1,6 @@
 import { CreateEventDto, UpdateEventDto } from '@app/common';
 import { DatabaseService, events } from '@app/database';
-import { KAFKA_SERVICE, KAFKA_TOPICS } from '@app/kafka';
+import { KAFKA_SERVICE, KAFKA_TOPICS } from '@app/kafka-cluster';
 import {
   ForbiddenException,
   Inject,

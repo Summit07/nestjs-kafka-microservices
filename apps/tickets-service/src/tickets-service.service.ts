@@ -1,6 +1,6 @@
 import { PurchaseTicketDto } from '@app/common';
 import { DatabaseService, events, tickets } from '@app/database';
-import { KAFKA_SERVICE, KAFKA_TOPICS } from '@app/kafka';
+import { KAFKA_SERVICE, KAFKA_TOPICS } from '@app/kafka-cluster';
 import {
   BadRequestException,
   ForbiddenException,

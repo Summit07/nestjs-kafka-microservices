@@ -1,7 +1,7 @@
 import { Controller, Get, Logger } from '@nestjs/common';
 import { NotificationsServiceService } from './notifications-service.service';
 import { EventPattern, Payload } from '@nestjs/microservices';
-import { KAFKA_TOPICS } from '@app/kafka';
+import { KAFKA_TOPICS } from '@app/kafka-cluster';
 
 @Controller()
 export class NotificationsServiceController {

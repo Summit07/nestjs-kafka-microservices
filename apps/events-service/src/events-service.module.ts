@@ -1,7 +1,7 @@
 import { Module } from '@nestjs/common';
 import { EventsServiceController } from './events-service.controller';
 import { EventsServiceService } from './events-service.service';
-import { KafkaModule } from '@app/kafka';
+import { KafkaClusterModule as KafkaModule } from '@app/kafka-cluster';
 import { DatabaseModule } from '@app/database';
 
 @Module({
